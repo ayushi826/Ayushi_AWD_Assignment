@@ -1,4 +1,4 @@
-# AYUSHI_ASSIGNMENT
+# Advance_Web_Design_ASSIGNMENT
 
 This repository contains my assignment submission created using **HTML** and related assets.  
 The project demonstrates basic web structure, file organization, and use of Git & GitHub for version control.
